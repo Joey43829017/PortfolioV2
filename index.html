@@ -23,6 +23,7 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
+        <canvas id="hero-canvas"></canvas>
         <div class="hero-content">
             <h1>Mechanical Engineering<br>& Agentic AI Development</h1>
             <p>From concept to production. Physics-first design.<br>Autonomous systems for intelligent agents.</p>
@@ -50,10 +51,12 @@
                     <h3>The Challenge</h3>
                     <p>Traditional putters suffer from face rotation and inconsistent alignment during stroke. Zero torque designs eliminate unwanted torsion for improved accuracy.</p>
                     
+                    <a href="putter-report.pdf" class="btn btn-outline btn-small">📄 Download Full IEEE Report</a>
+                    
                     <div class="metrics-grid">
                         <div class="metric-card">
                             <span class="metric-icon">⚖️</span>
-                            <span class="metric-value">2850 g·cm²</span>
+                            <span class="metric-value">5000+ g·cm²</span>
                             <span class="metric-label">MOI (Moment of Inertia)</span>
                         </div>
                         <div class="metric-card">
@@ -62,14 +65,14 @@
                             <span class="metric-label">Torsional Stability</span>
                         </div>
                         <div class="metric-card">
-                            <span class="metric-icon">⏱️</span>
-                            <span class="metric-value">6 Months</span>
-                            <span class="metric-label">Design to Production</span>
+                            <span class="metric-icon">⚡</span>
+                            <span class="metric-value">COR 0.65±0.5</span>
+                            <span class="metric-label">Coefficient of Restitution</span>
                         </div>
                         <div class="metric-card">
-                            <span class="metric-icon">🔧</span>
-                            <span class="metric-value">CNC Machined</span>
-                            <span class="metric-label">Manufacturing Method</span>
+                            <span class="metric-icon">📐</span>
+                            <span class="metric-value">3.5°</span>
+                            <span class="metric-label">Static Loft (Target)</span>
                         </div>
                     </div>
 
@@ -134,7 +137,88 @@
             </div>
         </div>
     </section>
-
+    
+    <!-- Technical Specifications from IEEE Report -->
+    <section class="technical-specs-section">
+        <div class="container">
+            <h2>Technical Specifications (IEEE Report)</h2>
+            
+            <div class="specs-grid">
+                <div class="spec-card">
+                    <h3>📋 Design Specification</h3>
+                    <table>
+                        <tr><th>Parameter</th><th>Target Specification</th><th>Rationale</th></tr>
+                        <tr><td>Head Type</td><td>High-MOI Mallet; I ≥ 5000 g·cm²</td><td>Forgiveness is non-negotiable</td></tr>
+                        <tr><td>Face Technology</td><td>Slow Milled Aluminum Finish</td><td>Good feel → predictable distance control</td></tr>
+                        <tr><td>Center of Gravity</td><td>Slightly behind club face</td><td>Zero torque for square ball strikes</td></tr>
+                        <tr><td>Static Loft</td><td>3.5°</td><td>Consistent dynamic loft (standard angle)</td></tr>
+                        <tr><td>Coefficient of Restitution</td><td>0.65 ± 0.5</td><td>Energy transfer consistency</td></tr>
+                        <tr><td>Initial Topspin</td><td>≥ 15 rad/s</td><td>Skid-roll transition optimization</td></tr>
+                        <tr><td>Shaft</td><td>34 in.</td><td>Comfortable for the player's putting stroke</td></tr>
+                        <tr><td>Grip</td><td>Straight Grip</td><td>Common putter feature</td></tr>
+                    </table>
+                </div>
+                
+                <div class="spec-card">
+                    <h3>🧮 Physics Foundations</h3>
+                    <div class="physics-equations">
+                        <div class="equation">
+                            <span class="equation-label">Moment of Inertia (Eq. 1)</span>
+                            <span class="equation-math">I = Σ(mᵢ × rᵢ²)</span>
+                            <p class="equation-note">Higher MOI reduces rotational penalty on off-center hits</p>
+                        </div>
+                        <div class="equation">
+                            <span class="equation-label">Dynamic Loft (Eq. 2)</span>
+                            <span class="equation-math">θ_dynamic = θ_static + Δθ_deflection</span>
+                            <p class="equation-note">Minimizing dynamic loft variation reduces three-putt frequency</p>
+                        </div>
+                        <div class="equation">
+                            <span class="equation-label">Gravitational Torque (Eq. 3)</span>
+                            <span class="equation-math">τ_gravity = m × g × r_CG × sin(φ)</span>
+                            <p class="equation-note">Optimizing initial backspin shortens skid-roll transition</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="materials-section">
+                <h3>🔬 Materials & Manufacturing</h3>
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <h4>Club Head</h4>
+                        <p><strong>Material:</strong> 6061 Aluminum (Industry Standard)</p>
+                        <p><strong>Rationale:</strong> Balance of cost efficiency and machinability. Provides exceptional feel while striking the ball.</p>
+                        <p><strong>Tolerance:</strong> ±0.005 in precision machining</p>
+                    </div>
+                    <div class="material-card">
+                        <h4>Weighting System</h4>
+                        <p><strong>Material:</strong> 304 Stainless Steel</p>
+                        <p><strong>Rationale:</strong> Corrosion resistance for outdoor exposure. Originally 303 considered, but 304 provides better weather protection.</p>
+                        <p><strong>Implementation:</strong> Distributed to club perimeter to maximize MOI</p>
+                    </div>
+                    <div class="material-card">
+                        <h4>Surface Finish</h4>
+                        <p><strong>Roughness:</strong> 125 µin (2.3 µm) Ra minimum</p>
+                        <p><strong>Treatment:</strong> Black Anodize coating</p>
+                        <p><strong>Edge Treatment:</strong> All sharp edges broken, burrs removed</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="zero-torque-explanation">
+                <h3>⚡ What is Zero Torque Design?</h3>
+                <p>The Zero Torque design is balanced in all directions around the shaft. When the putter is balanced on the shaft regardless of orientation, it will not self-correct because one side of the club always has the same weight as the opposite side. This design ensures that:</p>
+                <ul>
+                    <li><strong>The shaft intersects with the center of gravity</strong> — critical for eliminating unwanted rotation</li>
+                    <li><strong>Center-shafted placement</strong> provides maximum comfort and accuracy (validated at Golf Galaxy)</li>
+                    <li><strong>Symmetrical weight distribution</strong> eliminates torque-induced face rotation during stroke</li>
+                </ul>
+            </div>
+            
+            <a href="putter-report.pdf" class="btn btn-primary">📄 View Full IEEE Report (9 Pages)</a>
+        </div>
+    </section>
+    
     <!-- Additional Projects -->
     <section id="projects" class="projects-section">
         <div class="container">
@@ -168,27 +252,42 @@
             <div class="about-grid">
                 <div class="about-content">
                     <h2>About Me</h2>
-                    <p>I'm Joey Kozlowski, a mechanical engineer bridging physical systems and digital intelligence. I design products that work through physics-first principles and build algorithms that execute with precision.</p>
+                    <p>I'm Joey Kozlowski, a mechanical engineer at The Ohio State University (3.40 GPA) bridging physical systems and digital intelligence. Currently working as an Undergraduate Teaching Assistant in the Department of Mechanical and Aerospace Engineering.</p>
                     
                     <div class="skills-grid">
                         <div class="skill-category">
                             <h4>Mechanical Design</h4>
                             <ul>
-                                <li>Fusion 360 CAD</li>
+                                <li>SolidWorks & Onshape CAD</li>
+                                <li>MATLAB & Excel</li>
+                                <li>CNC Machining (Lathes, Mills)</li>
                                 <li>3D Printing</li>
-                                <li>CNC Machining</li>
-                                <li>FEA Analysis</li>
+                                <li>Fundamentals of Engineering Projects</li>
                             </ul>
                         </div>
                         <div class="skill-category">
-                            <h4>Agentic AI & Software</h4>
+                            <h4>Agentic AI & Software Development</h4>
                             <ul>
-                                <li>Python/C++</li>
+                                <li>AI Agent Configuration & Workflows</li>
+                                <li>Python/C++ Programming</li>
                                 <li>Reinforcement Learning</li>
-                                <li>LLM Agentic Workflows</li>
-                                <li>MVP Development</li>
+                                <li>LLM Agentic Applications</li>
+                                <li>Mechatronics & Arduino Prototyping</li>
                             </ul>
                         </div>
+                        <div class="skill-category">
+                            <h4>Professional Experience</h4>
+                            <ul>
+                                <li><strong>CSA Group (Intern, Jun-Aug 2026):</strong> EPA WaterSense testing, AI Agents for procurement use cases</li>
+                                <li><strong>OSU Teaching Assistant:</strong> ME 2850.01 Numerical Methods instruction</li>
+                                <li><strong>Campus Orchestra:</strong> First violinist in symphony ensemble</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-download">
+                        <h3>📄 Resume</h3>
+                        <a href="resume.pdf" target="_blank" class="btn btn-outline">View Full Resume</a>
                     </div>
                 </div>
 
