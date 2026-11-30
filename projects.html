@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Joseph Kozlowski Portfolio</title>
+  <meta name="description" content="Portfolio of Joseph Kozlowski's mechanical engineering projects including Zero Torque Golf Putter, Vibration Isolation System, Air Motor Piston Lab, Arduino Mechatronics, and Computer on Wheels Design.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="padding: 4rem 0;">
+    <div class="container">
+      <h1>Featured Projects</h1>
+      <p class="tagline">Design | Analysis | Manufacturing | Innovation</p>
+    </div>
+  </section>
+
+  <!-- Zero Torque Putter - Featured Case Study -->
+  <section class="section" style="background: var(--light-grey);">
+    <div class="container">
+      <div style="background: var(--white); border-radius: 12px; padding: 3rem; border-left: 8px solid var(--primary-red); margin-bottom: 2rem;">
+        <h2 style="color: var(--primary-red); font-size: 2.5rem; margin-bottom: 1rem;">Zero Torque Golf Putter</h2>
+        <p><strong style="color: var(--text-color);">Primary Feature - Production Ready Design</strong></p>
+        <br>
+        <p style="font-size: 1.1rem; line-height: 1.8;">
+          Original production ready putter designed from scratch, where market research determined target design specifications. 
+          2D engineering drawings and 3D Model drafted in Onshape then through Xometry was CNC Machined. 
+          Emphasis on practical Design for Manufacture techniques as well as proper technical communication to machinists.
+        </p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 2rem;">
+          <div class="skill-category">
+            <h4 style="color: var(--primary-red);">Onshape Drawings</h4>
+            <p>Complete 2D/3D production drawings</p>
+          </div>
+          
+          <div class="skill-category">
+            <h4 style="color: var(--primary-red);">Xometry Machining</h4>
+            <p>CNC machined to specification</p>
+          </div>
+          
+          <div class="skill-category">
+            <h4 style="color: var(--primary-red);">Design for Manufacture</h4>
+            <p>Practical manufacturing techniques</p>
+          </div>
+          
+          <div class="skill-category">
+            <h4 style="color: var(--primary-red);">Technical Communication</h4>
+            <p>Expert communication with machinists</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Projects Grid -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 1rem;">All Projects</h2>
+      
+      <div class="project-grid">
+        <!-- Zero Torque Putter - Featured (Largest) -->
+        <div class="project-card large" id="zero-torque-putter">
+          <h3 class="project-title">Zero Torque Golf Putter</h3>
+          <p><strong style="color: var(--primary-red);">Design | Analysis | Manufacturing</strong></p>
+          <br>
+          <p style="font-size: 1.05rem; line-height: 1.8;">Original production ready putter designed from scratch, where market research determined target design specifications. 2D engineering drawings and 3D Model drafted in Onshape then through Xometry was CNC Machined. Emphasis on practical Design for Manufacture techniques as well as proper technical communication to machinists.</p>
+          
+          <div class="tech-stack">
+            <span class="tech-badge">SolidWorks</span>
+            <span class="tech-badge">Onshape</span>
+            <span class="tech-badge">CNC Machining</span>
+            <span class="tech-badge">3D Printing</span>
+            <span class="tech-badge">Market Research</span>
+          </div>
+          
+          <div class="pdf-embed-container">
+            <h4 style="margin-top: 1.5rem; color: var(--dark-grey);">Documentation</h4>
+            <iframe 
+              src="/assets/pdfs/Putter Report.pdf"
+              width="100%" 
+              height="600px"
+              style="border: none; border-radius: 8px;"
+              title="Zero Torque Golf Putter Documentation">
+            </iframe>
+            <button class="btn-primary" onclick="window.open('/assets/pdfs/Putter Report.pdf', '_blank')">
+              Download Full Report
+            </button>
+          </div>
+        </div>
+
+        <!-- Vibration Isolation System -->
+        <div class="project-card">
+          <h3 class="project-title">Vibration Isolation System</h3>
+          <p><strong>Analysis | Numerical Methods</strong></p>
+          <br>
+          <p style="font-size: 1.05rem; line-height: 1.8;">Evaluated a vibration isolation mount for a small mechanical system and reached engineering conclusions. Project analysis conducted in MATLAB where coding and calculations happened. Responsible for force-displacement curve fitting and Model Selection, Local stiffness from Numerical Differentiation.</p>
+          
+          <div class="tech-stack">
+            <span class="tech-badge">MATLAB</span>
+            <span class="tech-badge">Excel</span>
+            <span class="tech-badge">Numerical Analysis</span>
+            <span class="tech-badge">Curve Fitting</span>
+          </div>
+          
+          <div class="pdf-embed-container">
+            <h4 style="margin-top: 1.5rem; color: var(--dark-grey);">Documentation</h4>
+            <iframe 
+              src="/assets/pdfs/Numerical Methods Final Project Report.pdf"
+              width="100%" 
+              height="600px"
+              style="border: none; border-radius: 8px;"
+              title="Vibration Isolation Analysis">
+            </iframe>
+            <button class="btn-secondary" onclick="window.open('/assets/pdfs/Numerical Methods Final Project Report.pdf', '_blank')">
+              Download Full Report
+            </button>
+          </div>
+        </div>
+
+        <!-- Air Motor Piston -->
+        <div class="project-card">
+          <h3 class="project-title">Air Motor Piston Lab</h3>
+          <p><strong>Machining | Hands-On Manufacturing</strong></p>
+          <br>
+          <p style="font-size: 1.05rem; line-height: 1.8;">Hands-on experience gained in a machine shop, use of lathes, CNC, and mills to mill, tap, thread, bore, etc. Throughout the lab section, an air motor piston block was machined and toleranced to one thousandth of an inch.</p>
+          
+          <div class="tech-stack">
+            <span class="tech-badge">Lathe Operations</span>
+            <span class="tech-badge">CNC</span>
+            <span class="tech-badge">Mill Operations</span>
+            <span class="tech-badge">Tolerance Analysis</span>
+          </div>
+          
+          <div class="pdf-embed-container">
+            <h4 style="margin-top: 1.5rem; color: var(--dark-grey);">Project Details Only</h4>
+            <p>No PDF documentation available.</p>
+            <p style="font-size: 0.9rem;">Hands-on laboratory work focusing on precision machining techniques and dimensional tolerancing to engineering standards.</p>
+            <a href="https://github.com/Joey43829017" target="_blank" class="btn-secondary" style="margin-top: 1rem; display: inline-block;">
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Arduino Prototype -->
+        <div class="project-card">
+          <h3 class="project-title">Arduino Mechatronics Project</h3>
+          <p><strong>Mechatronics | Embedded Systems</strong></p>
+          <br>
+          <p style="font-size: 1.05rem; line-height: 1.8;">Design project where Arduino IDE and microcontrollers, computing, and circuitry are taught relating to mechatronics. Prototype contained: servo motor, sound sensor module, LCD display with shift register, and infrared remote.</p>
+          
+          <div class="tech-stack">
+            <span class="tech-badge">Arduino IDE</span>
+            <span class="tech-badge">Microcontrollers</span>
+            <span class="tech-badge">Circuit Design</span>
+            <span class="tech-badge">Servo Motors</span>
+          </div>
+          
+          <div class="pdf-embed-container">
+            <h4 style="margin-top: 1.5rem; color: var(--dark-grey);">Documentation</h4>
+            <iframe 
+              src="/assets/pdfs/ME 2900 Arduino Poster.pdf"
+              width="100%" 
+              height="600px"
+              style="border: none; border-radius: 8px;"
+              title="Arduino Mechatronics Project">
+            </iframe>
+            <button class="btn-secondary" onclick="window.open('/assets/pdfs/ME 2900 Arduino Poster.pdf', '_blank')">
+              Download Full Report
+            </button>
+          </div>
+        </div>
+
+        <!-- Computer on Wheels -->
+        <div class="project-card">
+          <h3 class="project-title">Computer on Wheels Design</h3>
+          <p><strong>Product Development | Cost Optimization</strong></p>
+          <br>
+          <p style="font-size: 1.05rem; line-height: 1.8;">Gained experience in CAD design, 3D printing techniques, technical design review, and working together as a team. An improved Computer on Wheels design was created that reduced cost but at the same time increased product performance for nurses in hospitals.</p>
+          
+          <div class="tech-stack">
+            <span class="tech-badge">CAD Design</span>
+            <span class="tech-badge">3D Printing</span>
+            <span class="tech-badge">Technical Reviews</span>
+            <span class="tech-badge">Cost Analysis</span>
+          </div>
+          
+          <div class="pdf-embed-container">
+            <h4 style="margin-top: 1.5rem; color: var(--dark-grey);">Documentation</h4>
+            <iframe 
+              src="/assets/pdfs/Technical Design Review 1182.pdf"
+              width="100%" 
+              height="600px"
+              style="border: none; border-radius: 8px;"
+              title="Computer on Wheels Design">
+            </iframe>
+            <button class="btn-secondary" onclick="window.open('/assets/pdfs/Technical Design Review 1182.pdf', '_blank')">
+              Download Full Report
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" style="background: var(--light-grey);" id="skills">
+    <div class="container">
+      <h2 style="text-align: center;">Technical Expertise</h2>
+      
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4>CAD & Design</h4>
+          <p>SolidWorks, Onshape, 3D Modeling, Technical Drawings</p>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Analysis & Simulation</h4>
+          <p>MATLAB, Excel (Data Analysis), Numerical Methods</p>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Machining</h4>
+          <p>CNC Machining, Lathe Operations, Mill Operations, 3D Printing</p>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Emerging Tech</h4>
+          <p>Agentic AI, Local LLMs, Mechatronics</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="osu-credentials">
+    <div class="container">
+      <h3>Ohio State University</h3>
+      <p>Undergraduate Teaching Assistant | Mechanical Engineering Student<br>
+      kozlowski.109@osu.edu | github.com/Joey43829017</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Sitemap location (for search engines)
+Sitemap: https://joey43829017.github.io/portfolio/sitemap.xml
+
+# Allow all crawlers to index this portfolio site
+User-agent: *
+Allow: /
+
+# Disallow common non-essential paths
+Disallow: /.git/
+Disallow: /.nojekyll
+Disallow: /*?*

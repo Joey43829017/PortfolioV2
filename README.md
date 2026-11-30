@@ -1,176 +1,164 @@
-# Joey Kozlowski | Mechanical Engineer & Agentic AI Developer Portfolio
+# Joseph Kozlowski - Mechanical Engineering Portfolio
 
-## Zero Torque Golf Putter — Flagship Engineering Project
+Undergraduate Teaching Assistant & Mechanical Engineering Student at Ohio State University
 
-This portfolio showcases my **Zero Torque Golf Putter** as the flagship engineering project, demonstrating end-to-end product development from market research to CNC production. Built with premium Apple-style case study design and dark theme.
+## 🚀 Quick Start
 
----
+This is a static portfolio website hosted on GitHub Pages with **zero build steps**. All CSS/JS load via CDN for instant deployment.
 
-## Quick Start
-
-### For Recruiters & Hiring Managers
-- **Homepage:** View Zero Torque Golf Putter with 3D viewer and technical metrics
-- **Case Study:** Read detailed engineering story (7 scroll sections)
-- **About Me:** Learn my approach to physics-first design and agentic AI
-
-Deployed at: `https://YOUR-USERNAME.github.io/golf-putter-portfolio/`
-
----
-
-## Project Structure
-
-```
-Golf_Putter_Portfolio/
-├── index.html              # Homepage with featured project + 3D viewer
-├── case-study.html         # Apple-style engineering case study
-├── styles.css              # Dark premium theme (no headshot)
-├── case-study.css          # Case study specific styles
-├── script.js               # Three.js viewer + scroll animations
-├── images/                 # YOUR PROJECT PHOTOS
-│   ├── cad-render-isometric.png    ← CAD design from Onshape
-│   ├── engineering-drawings-with-gdnt.png  ← GD&T drawings with tolerances
-│   └── finished-putter-black-anodized.jpg      ← Machined product photo
-├── README.md               # This documentation
-└── PORTFOLIO-COMPLETE.md   # Deployment summary
-
----
-
-## The Zero Torque Golf Putter — Key Specs
-
-**From IEEE Report:** Complete physics-based design specification documented in attached PDF report (9 pages, includes equations, materials tables, and manufacturing constraints).
-
-**Technical Highlights:**
-| Metric | Specification |
-|--------|---------------|
-| **MOI** (Moment of Inertia) | ≥ 5000 g·cm² (forgiveness guaranteed) |
-| **Static Loft** | 3.5° ± 0.5° (consistent launch) |
-| **Coefficient of Restitution** | 0.65 ± 0.5 (energy transfer optimized) |
-| **Torsional Stability** | ±0.5° |
-| **Initial Topspin** | ≥ 15 rad/s (skid-roll transition control) |
-
-### Engineering Journey
-- **Months 0-2:** Market research & competitive analysis
-- **Months 2-4:** CAD development (Fusion 360/Onshape) with iterative revisions
-- **Months 4-5:** Design for Manufacturing (GD&T, DFM), material selection
-- **Months 5-6:** CNC production via Xometry, quality testing
-
----
-
-## IEEE Report Integration
-
-The full engineering report is integrated into the website as a downloadable PDF. The report includes:
-
-- 📋 Complete design specification table (Table I)
-- 🧮 Physics foundation equations (MOI, dynamic loft, gravitational torque)
-- 🔬 Materials selection rationale (6061 aluminum, 304 stainless steel)
-- ⚙️ Manufacturing constraints and tolerance specifications
-- 📐 CAD model evolution and revision notes
-- ✅ Quality assurance documentation with engraved identification
-
-**Download the full report:** [Click here to view IEEE report](./putter-report.pdf)
-
----
-
----
-
-## Skills & Expertise
-
-### Mechanical Design
-- Fusion 360 CAD, Onshape
-- 3D Printing (rapid prototyping)
-- CNC Machining (Xometry workflow)
-- FEA Analysis
-
-### Agentic AI & Software
-- Python/C++
-- Reinforcement Learning
-- LLM Agentic Workflows
-- MVP Development
-
----
-
-## Deploying to GitHub Pages
-
-### Quick Deployment (3 Steps)
+### Local Preview
 
 ```bash
-cd "C:\Users\joeyk\Golf_Putter_Portfolio"
-git init
-git branch -M main
-git add .
-git commit -m "Portfolio deployment"
-git remote add origin https://github.com/YOUR-USERNAME/your-repo.git
-git push -u origin main
+cd "C:\Users\joeyk\OneDrive\Documents\Assets\portfolio"
+# Just open index.html in your browser
+start index.html
 ```
 
-Then enable **Pages** in GitHub Settings → Pages (select `main` branch, `/` folder).
+### Deploy to GitHub Pages
 
-Your site will be live at:
-```
-https://YOUR-USERNAME.github.io/golf-putter-portfolio/
-```
-
-⏱️ Rebuilds typically complete within 60 seconds.
+1. Push all files to your repository: `https://github.com/Joey43829017/portfolio`
+2. Go to repo **Settings → Pages**
+3. Select **Branch: main**, **Folder: / (root)**
+4. Click **Save** - site goes live at `https://joey43829017.github.io/portfolio/`
 
 ---
 
-## Customization Guide
+## 📄 Project List
 
-### Updating Technical Metrics
-Edit `index.html` - Featured Project Section metrics-grid
+| Project | Description | Documentation |
+|---------|-------------|---------------|
+| **Zero Torque Golf Putter** ⭐ | Production-ready putter with CNC machining and Onshape drawings | [`Putter Report.pdf`](assets/pdfs/Putter Report.pdf) |
+| Vibration Isolation System | MATLAB analysis with curve fitting | [`Numerical Methods Final Project Report.pdf`](assets/pdfs/Numerical Methods Final Project Report.pdf) |
+| Air Motor Piston Lab | Machine shop hands-on experience | No PDF (description only) |
+| Arduino Mechatronics | Embedded systems project | [`ME 2900 Arduino Poster.pdf`](assets/pdfs/ME 2900 Arduino Poster.pdf) |
+| Computer on Wheels | Cost optimization for hospitals | [`Technical Design Review 1182.pdf`](assets/pdfs/Technical Design Review 1182.pdf) |
 
-### Adding More Projects  
-Copy the project card pattern in the projects-section
+---
 
-### Theme Colors (styles.css)
+## 📁 PDF Upload Guide
+
+Upload project documentation to the `/assets/pdfs/` folder:
+
+```bash
+# Copy PDFs from your local folder
+xcopy "C:\Users\joeyk\OneDrive\Documents\Assets\pdfs\*" "C:\Users\joeyk\OneDrive\Documents\Assets\portfolio\assets\pdfs\" /Y
+```
+
+**Required PDF Files:**
+- `Putter Report.pdf` → Zero Torque Golf Putter
+- `Numerical Methods Final Project Report.pdf` → Vibration Isolation System
+- `ME 2900 Arduino Poster.pdf` → Arduino Mechatronics Project
+- `Technical Design Review 1182.pdf` → Computer on Wheels Design
+
+**Air Motor Piston**: No PDF needed (description-only card)
+
+---
+
+## 🎨 Color Scheme Guide (Ohio State Theme)
+
 ```css
---bg-primary: #0a0a0b;       /* Dark background */
---accent: #3b82f6;           /* Blue accent */
---text-primary: #ffffff;     /* White text */
+Primary Red:    #BB0000  /* Ohio State cardinal */
+Dark Grey:      #2D2D2D  /* Text and backgrounds */
+Light Grey:     #F5F5F5  /* Sections and cards */
+White:          #FFFFFF  /* Primary background */
+```
+
+Use these colors for branding consistency. All pages already implement Ohio State red/grey theme.
+
+---
+
+## 📖 Pages Overview
+
+### Homepage (`index.html`)
+- Hero section with introduction
+- Featured projects grid (Zero Torque Putter first and largest)
+- Skills overview
+- Contact form
+
+### Projects Page (`projects.html`)
+- Detailed project cards with PDF iframes
+- Zero Torque Putter full-page case study
+- All 5 projects with tech stack badges
+
+### About Page (`about.html`)
+- Professional bio
+- Education & experience
+- Technical skills breakdown
+- GitHub link
+
+### Contact Page (`contact.html`)
+- Contact form with validation
+- Alternative contact methods (email, GitHub, LinkedIn)
+- Ohio State footer
+
+---
+
+## 🔧 File Structure
+
+```
+portfolio/
+├── index.html              ← Homepage
+├── projects.html           ← All projects with PDFs
+├── about.html              ← Bio & skills
+├── contact.html            ← Contact form
+├── assets/
+│   ├── pdfs/               ← Upload 4 PDF docs here
+│   │   ├── Putter Report.pdf
+│   │   ├── Numerical Methods Final Project Report.pdf
+│   │   ├── ME 2900 Arduino Poster.pdf
+│   │   └── Technical Design Review 1182.pdf
+│   └── images/             ← Optional: profile photos
+├── styles/
+│   ├── main.css            ← Ohio State theme CSS
+│   └── responsive.css      ← Responsive styles (optional)
+├── scripts/
+│   ├── main.js             ← Form validation & interactivity
+│   └── contact-form.js     ← Contact form logic
+├── CNAME                   ← Custom domain (GitHub Pages)
+├── .nojekyll              ← GitHub Pages cache control
+├── robots.txt              ← SEO optimization
+├── favicon.ico             ← Browser tab icon
+└── README.md               ← This file
 ```
 
 ---
 
-## Customization Guide
+## 🌐 GitHub Profile Links
 
-### Updating Technical Metrics
-Edit `index.html` - Featured Project Section:
-- MOI values
-- Torsional stability specs
-- Production timeline
+### Primary Portfolio
+- **Code**: [`github.com/Joey43829017`](https://github.com/Joey43829017)
 
-### Adding More Projects
-Copy existing project card pattern and add to projects-section.
-
-### Theme Customization
-All colors defined in `styles.css` via CSS custom properties (--bg-primary, etc.)
+### V2 Options (Future Consideration)
+- Create separate repos: `portfolio-v2`, `engineering-portfolio`
+- Use GitHub Pages subdirectories for project-specific pages
 
 ---
 
-## Recruiter Takeaway
+## 📱 Responsive Design
 
-> "I can take a product from concept to production."
+The site is fully responsive with mobile-first approach:
+- ✅ Desktop (1200px+)
+- ✅ Tablet (768px - 1200px)
+- ✅ Mobile (< 768px)
 
-The Zero Torque Golf Putter demonstrates:
-- ✅ Market research and problem definition
-- ✅ Engineering analysis and requirements specification  
-- ✅ CAD design with iterative development
-- ✅ Design for Manufacturing (GD&T, tolerancing)
-- ✅ Real-world CNC production via Xometry
-- ✅ Professional documentation + quality photography
+Test on all device sizes in your browser's Developer Tools.
 
 ---
 
-## Contact
+## 📄 License
 
-- 📧 **Email:** kozlowski.109@osu.edu
-- 💼 **LinkedIn:** https://www.linkedin.com/in/joseph-kozlowski-8255dfs0093636312
-- 🐙 **GitHub:** https://github.com/joeykozlo
-
-Open to collaboration on mechanical design and agentic AI projects.
+This portfolio is my personal work and not affiliated with Ohio State University. All project documentation PDFs belong to their respective owners.
 
 ---
 
-## License
+## 🎯 Next Steps
 
-MIT License — feel free to use this portfolio template for your own engineering projects!
+1. ✅ Push files to GitHub repository
+2. ✅ Upload 4 PDF files to `/assets/pdfs/` on GitHub
+3. ✅ Go to repo Settings → Pages
+4. ✅ Enable GitHub Pages (Branch: main, Folder: /)
+5. ✅ Visit `https://joey43829017.github.io/portfolio/`
+
+---
+
+**Questions?** Contact: kozlowski.109@osu.edu
